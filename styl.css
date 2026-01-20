@@ -1,0 +1,66 @@
+.sarlavha{
+    background-color:cadetblue ;
+    border: 5px solid red;
+    border-radius: 25px;
+    text-align: center;
+}
+.qator1{
+    color: red;
+}
+.qator2{
+    color: green;
+}
+.sarlavha1{
+    color: green;
+    background-color: yellow;
+    border-radius: 25px; 
+    text-align: center;
+}
+img{
+    width: 650px;
+}
+iframe{
+    width: 1500px;
+    height: 700px;
+}
+.qator3{
+    color: green;
+}
+.text{
+    width: 1200px;
+    height: 50px;
+
+}
+.sunnat{
+    color: green;
+}
+button{
+   background-color: aqua;
+    width: 450px;
+    font-size: 30px;
+    color: white;
+}
+table{
+    border-collapse: collapse;
+    width: 70%;
+}
+td,th{
+     border: 2px solid white;
+     color: white;
+}
+th{
+    background-color: green;
+}
+.sunnat13{
+    background-color: blue;
+
+}
+td{
+    background-color: red;
+}
+.sunnatnegr{
+    background-color: black;
+}
+.sunnat10{
+    color: white;
+}
